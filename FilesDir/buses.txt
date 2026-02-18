@@ -1,0 +1,6 @@
+BS101,R12,30,Colombo,Kandy,07:00,250
+BS102,R12,30,Kandy,Colombo,10:00,250
+BS205,R05,45,Galle,Matara,08:30,150
+BS206,R05,45,Matara,Galle,11.30,150
+BS310,R21,35,Negombo,Kurunegala,09:15,180
+BS415,R08,50,Anuradhapura,Polonnaruwa,14:00,200
