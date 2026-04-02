@@ -1,6 +1,6 @@
 # Bus Reservation System
 
-This is a bus reservation system of transport company used to manage day-to-day busines operations.
+The bus reservation system used for managing passenger bookings for buses. It uses a linked-list based queue data structure to organize customer reservations for each bus route, ensuring a dynamic and efficient way of handling reservations.
 
 ## Tech Stack
 
